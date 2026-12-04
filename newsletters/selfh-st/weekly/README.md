@@ -2,6 +2,7 @@
 
 Generated Markdown archive from the public selfh.st weekly RSS feed.
 
+- [2026-12-04 - Self-Host Weekly (4 December 2026)](2026-12-04.md) - You had me at "opt-out"
 - [2026-11-27 - Self-Host Weekly (27 November 2026)](2026-11-27.md) - Let's talk turkey (and ducks)
 - [2026-11-20 - Self-Host Weekly (20 November 2026)](2026-11-20.md) - Another Brick in the Paywall
 - [2026-11-13 - Self-Host Weekly (13 November 2026)](2026-11-13.md) - Numbers don't lie (usually)
