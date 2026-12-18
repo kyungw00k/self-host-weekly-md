@@ -2,6 +2,7 @@
 
 Generated Markdown archive from the public selfh.st weekly RSS feed.
 
+- [2026-12-18 - Self-Host Weekly (18 December 2026)](2026-12-18.md) - Participation trophies for everyone
 - [2026-12-11 - Self-Host Weekly (11 December 2026)](2026-12-11.md) - Hot takes, no refunds
 - [2026-12-04 - Self-Host Weekly (4 December 2026)](2026-12-04.md) - You had me at "opt-out"
 - [2026-11-27 - Self-Host Weekly (27 November 2026)](2026-11-27.md) - Let's talk turkey (and ducks)
